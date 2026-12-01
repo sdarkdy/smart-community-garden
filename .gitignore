@@ -1,0 +1,36 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# NetBeans private configuration
+nbproject/private/
+nbactions.xml
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Sensitive configuration
+.env
+.env.*
+secrets.properties
+
+# Project documents pending review
+*.docx
+*.pdf
+*.pptx
+
+# Database dump pending security review
+smart_community_garden.sql
